@@ -1,0 +1,23 @@
+# Banco de dados (cada um cria o seu)
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Arquivos recebidos via transferência
+received_files/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store

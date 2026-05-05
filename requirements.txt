@@ -1,0 +1,16 @@
+# Dependências do projeto — Monitor Tietê (APS Network Chat)
+
+# GUI moderna baseada em tkinter
+customtkinter>=5.2.0
+
+# Manipulação de imagens para fundos de tela
+Pillow>=10.0.0
+
+# Testes de propriedade (property-based testing)
+hypothesis>=6.0
+
+# Framework de testes
+pytest>=7.0
+
+# Cobertura de testes
+pytest-cov>=4.0
